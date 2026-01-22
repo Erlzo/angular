@@ -1,0 +1,32 @@
+<nav class="navbar">
+  <div class="nav-container">
+    <h1 class="nav-title">Galería de Arte</h1>
+    <ul class="nav-links">
+      <li>
+        <a routerLink="/home" 
+           routerLinkActive="active" 
+           [routerLinkActiveOptions]="{ exact: true }">
+          Home
+        </a>
+      </li>
+      <li>
+        <a routerLink="/gallery/artists" 
+           routerLinkActive="active">
+          Galería
+        </a>
+      </li>
+      <li>
+        <a routerLink="/contacts" 
+           routerLinkActive="active" 
+           [routerLinkActiveOptions]="{ exact: true }">
+          Contáctanos
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<main class="main-content">
+  <router-outlet></router-outlet>
+</main>
+

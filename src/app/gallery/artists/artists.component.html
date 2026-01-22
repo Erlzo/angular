@@ -1,0 +1,15 @@
+<div class="artists-container">
+  <h2>Artistas Famosos</h2>
+  <div class="artists-grid">
+    @for (artist of artists; track artist.name) {
+      <div
+        class="artist-card"
+        [ngClass]="{ 'artist-hover': artist.hovered }"
+        (mouseenter)="onArtistMouseEnter(artist)"
+        (mouseleave)="onArtistMouseLeave(artist)">
+        <img [src]="artist.image" [alt]="artist.name" />
+        <h3>{{ artist.name }}</h3>
+      </div>
+    }
+  </div>
+</div>

@@ -1,0 +1,60 @@
+/* Desenvolupat per [Eric] - [13/12/2025] */
+
+.paints-container {
+  padding: 2rem;
+}
+
+.paints-container h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 2rem;
+}
+
+.paints-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.painting-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  border-left: 4px solid #f39c12;
+}
+
+.painting-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.painting-card h3 {
+  margin: 1rem 0;
+  color: #2c3e50;
+  font-size: 1.2rem;
+}
+
+/* ngClass: painting-hover */
+.painting-card.painting-hover {
+  background: #fff9e6;
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(243, 156, 18, 0.3);
+  border-left-color: #e67e22;
+  border-left-width: 6px;
+}
+
+.painting-card.painting-hover img {
+  transform: rotate(2deg) scale(1.05);
+}
+
+.painting-card.painting-hover h3 {
+  color: #e67e22;
+  font-weight: bold;
+}

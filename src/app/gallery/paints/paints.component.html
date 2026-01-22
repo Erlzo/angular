@@ -1,0 +1,15 @@
+<div class="paints-container">
+  <h2>Pinturas Famosas</h2>
+  <div class="paints-grid">
+    @for (painting of paintings; track painting.title) {
+      <div
+        class="painting-card"
+        [ngClass]="{ 'painting-hover': painting.hovered }"
+        (mouseenter)="onPaintingMouseEnter(painting)"
+        (mouseleave)="onPaintingMouseLeave(painting)">
+        <img [src]="painting.image" [alt]="painting.title" />
+        <h3>{{ painting.title }}</h3>
+      </div>
+    }
+  </div>
+</div>

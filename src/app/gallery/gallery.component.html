@@ -1,0 +1,28 @@
+<div class="gallery-container">
+  <h1>Galería de Arte</h1>
+  <p>Selecciona una sección para explorar:</p>
+
+  <div class="button-container">
+    <button
+      routerLink="artists"
+      class="gallery-btn"
+      [ngClass]="{ 'btn-hover': artistsHovered }"
+      (mouseenter)="onArtistsMouseEnter()"
+      (mouseleave)="onArtistsMouseLeave()">
+      Explorar Artistas
+    </button>
+
+    <button
+      routerLink="paints"
+      class="gallery-btn"
+      [ngClass]="{ 'btn-hover': paintsHovered }"
+      (mouseenter)="onPaintsMouseEnter()"
+      (mouseleave)="onPaintsMouseLeave()">
+      Explorar Pinturas
+    </button>
+  </div>
+
+  <div class="content-outlet">
+    <router-outlet></router-outlet>
+  </div>
+</div>
